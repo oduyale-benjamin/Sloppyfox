@@ -1,0 +1,38 @@
+body{
+    margin:0px;
+}
+input{
+    padding: 3px 3px;
+    margin: 20px 3px;
+}
+body{
+    background-image: url(image.webp);
+}
+header h1{
+    color: aqua;
+    animation-name:tem;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    
+}
+header{
+    background-color: rgb(133, 133, 133);
+    height: 100px;
+    top: -20px;
+    position: relative;
+}
+footer{
+    background-color: rgb(133, 133, 133);
+    top: 0px;
+    position: relative;
+}
+input{
+    background-color:rgb(6, 207, 243) ;
+    height: 20px
+}
+label{
+    color:rgb(26, 248, 6)
+}
+@keyframes tem{
+    to{transform: translateX(100vh);}
+}
